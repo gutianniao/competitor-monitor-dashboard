@@ -1,4 +1,4 @@
-# 皮具 & 乳胶制品竞品监控大屏
+#竞品监控大屏
 
 基于 Node.js 20（20.18.1 起）、Express、TypeScript、Prisma/SQLite、Playwright、node-cron、React 18、Vite、Tailwind CSS 和 ECharts 的竞品监控系统。新部署默认使用空数据库，可在「竞品管理」添加站点，也可导入自己的名单。
 
